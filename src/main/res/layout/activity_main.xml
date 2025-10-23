@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/gradient_background"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="32dp"
+        android:background="@drawable/gradient_background"
+        android:elevation="12dp">
+
+        <!-- Icon de statut animé -->
+        <ImageView
+            android:id="@+id/statusIcon"
+            android:layout_width="140dp"
+            android:layout_height="140dp"
+            android:src="@android:drawable/presence_offline"
+            android:layout_marginBottom="24dp"/>
+
+        <!-- Texte de statut principal -->
+        <TextView
+            android:id="@+id/statusText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Vérification en cours..."
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="#333333"
+            android:gravity="center"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Type de connexion détaillé -->
+        <TextView
+            android:id="@+id/connectionType"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Détection automatique..."
+            android:textSize="16sp"
+            android:textColor="#666666"
+            android:gravity="center"
+            android:layout_marginBottom="24dp"/>
+
+        <!-- Dernière mise à jour -->
+        <TextView
+            android:id="@+id/lastUpdate"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="--:--:--"
+            android:textSize="13sp"
+            android:textColor="#999999"
+            android:gravity="center"/>
+
+    </LinearLayout>
+
+    <!-- Badge "Auto" -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentTop="true"
+        android:layout_centerHorizontal="true"
+        android:text="🔄 MODE AUTOMATIQUE"
+        android:textSize="12sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:background="@drawable/badge_background"
+        android:padding="8dp"
+        android:layout_marginTop="24dp"/>
+
+    <!-- Info en bas -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true"
+        android:text="Surveillance en temps réel activée ⚡"
+        android:textSize="12sp"
+        android:textColor="#FFFFFF"
+        android:textStyle="italic"
+        android:layout_marginBottom="16dp"/>
+
+</RelativeLayout>
